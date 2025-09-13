@@ -1,0 +1,8 @@
+{
+  "name": "cloudflare-vite-get-started",
+  "compatibility_date": "2025-09-07",
+  "main": "./src/index.ts",
+  "ai": {
+    "binding": "AI"
+  }
+}
